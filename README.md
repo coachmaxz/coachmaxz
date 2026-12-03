@@ -24,7 +24,7 @@
 |------|-------|--------|
 | **IT Support & AI Software Developer** — Spring X Group Co., Ltd. (Freelance, Remote) | Maintain & develop the company website, IT support; AI-powered Vibe Coding (Codex, Claude, Gemini, GLM) and LLM platforms (NotebookLM, Manus) | Nov 2026 – Present |
 | **AI Full-Stack Developer** (Outsource) — Sathaporn Marketing Co., Ltd. (Remote) | Internal infrastructure & tech solutions; Next.js + NestJS web apps for ERP, Sales Tools, Marketing, Warehouse Management via AI-powered Vibe Coding & Claude Code | Sep 2026 – Oct 2026 |
-| **Full Stack / Mobile Developer** — Alpha Spaceone Co., Ltd. | Flutter apps, React.js + Nest.js, customer service system on LINE LIFF & Messaging | 2025 |
+| **Full Stack Engineer (Mobile & Web)** — Alpha Space One (Full-time, Remote) | Internal financial systems incl. online installment payment platform for IT equipment; troubleshooting & continuous improvement. React.js · NestJS · Flutter · LINE Bot / LINE LIFF | Oct 2024 – Oct 2025 |
 | **LINE Platform Developer** | LIFF apps, LINE Messaging API, chatbot & automation workflows | 2025 |
 | **DevOps / Server & Infrastructure** | GCP & Azure, Docker, VPS/Ubuntu, CI/CD, MySQL / MongoDB / Redis | 2022 – Present |
 | **Mobile Application Developer** (Outsource / NDA) | Cross-platform Android & iOS with Flutter, React Native, Xamarin, Ionic; real-time features | 2020 – Present |

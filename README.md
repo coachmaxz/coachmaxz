@@ -1,27 +1,89 @@
-# สวัสดีครับ ผมชื่อ Max (Eakkabin Jaikeawma) 👋
+<h1 align="center">Hi 👋, I'm Eakkabin Jaikeawma</h1>
+<h3 align="center">Full-Stack Software Developer · Mobile · DevOps — 10+ years building web, mobile & backend systems</h3>
 
-**AI & Vibe Coding, Flutter, React, Vue, PHP, Node.js, Rust, API & DevOps** ที่หลงใหลในการพัฒนาเว็บแอปพลิเคชัน การจัดการ Infrastructure และการใช้ Containerization
-
----
-
-### 🚀 เกี่ยวกับฉัน (About Me)
-- 💻 เชี่ยวชาญด้าน **Full-Stack Development** และ **DevOps**
-- 🐳 ชอบสร้างและแชร์โปรเจกต์ตัวอย่างเกี่ยวกับ **Docker**, **Nginx**, และ **PHP**
-- 🌱 กำลังศึกษาและอัปเดตเทคโนโลยีใหม่ๆ ด้าน Cloud และ Automation อย่างต่อเนื่อง
-- 🤝 เปิดรับการพูดคุยและแลกเปลี่ยนความรู้ด้านการพัฒนาซอฟต์แวร์และ DevOps
+<p align="center">
+  <a href="https://keptcode.online"><img src="https://img.shields.io/badge/Website-keptcode.com-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="mailto:eakkabin.max@outlook.com"><img src="https://img.shields.io/badge/Email-eakkabin.max%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Outsource%20%2F%20Freelance-2EA44F?style=for-the-badge" alt="Open to work"/>
+</p>
 
 ---
 
-### 🛠️ ทักษะและเครื่องมือ (Tech Stack)
-- **Backend & Languages:** PHP, JavaScript / Node.js
-- **DevOps & Infrastructure:** Docker, Nginx, Linux Server
-- **Real-time & Caching:** Socket.IO, Redis
+## 🧑‍💻 About Me
+
+- 🚀 Full-stack developer with **10+ years** of experience across web, mobile and backend development
+- 🧩 Skilled in modern **JavaScript frameworks**, **PHP** and **cloud-based infrastructure**
+- 🏗️ Strong background in designing **scalable systems**, building **cross-platform apps** and managing **DevOps workflows**
+- 💬 Building **LINE Platform** solutions — LIFF apps, LINE Messaging API, chatbots & automation
+- 📍 Based in Lampang, Thailand 🇹🇭
+
+## 💼 Experience
+
+| Role | Focus | Period |
+|------|-------|--------|
+| **Full Stack / Mobile Developer** — Alpha Spaceone Co., Ltd. | Flutter apps, React.js + Nest.js, customer service system on LINE LIFF & Messaging | 2025 |
+| **LINE Platform Developer** | LIFF apps, LINE Messaging API, chatbot & automation workflows | 2025 |
+| **DevOps / Server & Infrastructure** | GCP & Azure, Docker, VPS/Ubuntu, CI/CD, MySQL / MongoDB / Redis | 2022 – Present |
+| **Mobile Application Developer** (Outsource / NDA) | Cross-platform Android & iOS with Flutter, React Native, Xamarin, Ionic; real-time features | 2020 – Present |
+| **Full Stack Developer** (Outsource / NDA) | PHP & modern JS web apps, RESTful APIs, third-party integrations, Tailwind/Bootstrap UI, performance tuning | 2015 – Present |
+
+## 🛠️ Tech Stack
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,angular,tailwind,bootstrap,html,css,js" alt="Frontend"/>
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,dotnet,cs,go,rust" alt="Backend"/>
+</p>
+
+<sub>Also: CodeIgniter, Yii, Phalcon, ASP.NET Core</sub>
+
+**Mobile**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,androidstudio" alt="Mobile"/>
+</p>
+
+<sub>Flutter · React Native · Xamarin · Ionic</sub>
+
+**Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="Database"/>
+</p>
+
+<sub>MySQL · PostgreSQL · MariaDB · MongoDB · Redis</sub>
+
+**DevOps / Cloud / Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,ubuntu,linux,gcp,azure,nginx" alt="DevOps"/>
+</p>
+
+## 🎓 Education
+
+- **Lampang Inter-Tech College** — Information System (IS), 2011 – 2013
+- **Lampang College of Commerce and Technology (LCCT)** — Computer Business, 2009 – 2011
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=coachmaxz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coachmaxz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coachmaxz&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
 ---
 
-### 📌 โปรเจกต์ตัวอย่างที่น่าสนใจ
-- 🐳 **[docker-nginx-example](https://github.com/coachmaxz/docker-nginx-example)** — ตัวอย่างการตั้งค่าและใช้งาน Nginx (Engine-x) บน Docker
-- 🐘 **[docker-php83fpm-example](https://github.com/coachmaxz/docker-php83fpm-example)** — ตัวอย่างการใช้งาน PHP 8.3 FPM ร่วมกับ Docker
+<p align="center">💡 Available for <b>outsource & freelance</b> projects — web, mobile, LINE platform and cloud infrastructure. Let's build something together!</p>
 
 ---
 

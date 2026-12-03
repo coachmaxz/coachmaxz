@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Eakkabin Jaikeawma</h1>
-<h3 align="center">Full-Stack Software Developer · Mobile · DevOps — 10+ years building web, mobile & backend systems</h3>
+<h3 align="center">AI Full-Stack Software Developer · Mobile · DevOps — 10+ years building web, mobile & backend systems, now powered by AI</h3>
 
 <p align="center">
   <a href="https://keptcode.online"><img src="https://img.shields.io/badge/Website-keptcode.online-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>

@@ -14,7 +14,7 @@
 - 🚀 Full-stack developer with **10+ years** of experience across web, mobile and backend development
 - 🧩 Skilled in modern **JavaScript frameworks**, **PHP** and **cloud-based infrastructure**
 - 🏗️ Strong background in designing **scalable systems**, building **cross-platform apps** and managing **DevOps workflows**
-- 🤖 Shipping faster with **AI-powered development** — Claude Code, Codex, Gemini, GLM, NotebookLM, Manus
+- 🤖 Shipping faster with **AI-powered development** — building **Next.js** + **NestJS** business apps (ERP, Sales, Warehouse) with Claude Code, Codex, Gemini, GLM, NotebookLM, Manus
 - 💬 Building **LINE Platform** solutions — LIFF apps, LINE Messaging API, chatbots & automation
 - 📍 Based in Lampang, Thailand 🇹🇭
 
@@ -66,6 +66,24 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,ubuntu,linux,gcp,azure,nginx" alt="DevOps"/>
+</p>
+
+## 🤖 AI Tools
+
+**AI Coding Assistants (Vibe Coding)**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/GLM-1F6FEB?style=for-the-badge" alt="GLM"/>
+</p>
+
+**LLM Platforms**
+
+<p>
+  <img src="https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="NotebookLM"/>
+  <img src="https://img.shields.io/badge/Manus-111111?style=for-the-badge" alt="Manus"/>
 </p>
 
 ## 🎓 Education

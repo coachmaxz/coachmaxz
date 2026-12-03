@@ -26,8 +26,7 @@
 ---
 
 ### 📊 สถิติ GitHub (GitHub Stats)
-![coachmaxz's GitHub stats](https://vercel.app)
-
+[![@coachmaxz's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=coachmaxz&theme=2)](https://git-wrapped.com/2026/coachmaxz)
 ---
 
 ### 📫 ช่องทางการติดต่อ

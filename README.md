@@ -1,6 +1,6 @@
 # สวัสดีครับ ผมชื่อ Max (Eakkabin Jaikeawma) 👋
 
-**Software Developer (Full-Stack & DevOps)** ที่หลงใหลในการพัฒนาเว็บแอปพลิเคชัน การจัดการ Infrastructure และการใช้ Containerization
+**AI & Vibe Coding, Flutter, React, Vue, PHP, Node.js, Rust, API & DevOps** ที่หลงใหลในการพัฒนาเว็บแอปพลิเคชัน การจัดการ Infrastructure และการใช้ Containerization
 
 ---
 
@@ -27,6 +27,7 @@
 
 ### 📊 สถิติ GitHub (GitHub Stats)
 [![@coachmaxz's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=coachmaxz&theme=2)](https://git-wrapped.com/2026/coachmaxz)
+
 ---
 
 ### 📫 ช่องทางการติดต่อ

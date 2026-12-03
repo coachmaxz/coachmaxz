@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Software Developer · Mobile · DevOps — 10+ years building web, mobile & backend systems</h3>
 
 <p align="center">
-  <a href="https://keptcode.online"><img src="https://img.shields.io/badge/Website-keptcode.com-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://keptcode.online"><img src="https://img.shields.io/badge/Website-keptcode.online-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="mailto:eakkabin.max@outlook.com"><img src="https://img.shields.io/badge/Email-eakkabin.max%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Open%20to-Outsource%20%2F%20Freelance-2EA44F?style=for-the-badge" alt="Open to work"/>
 </p>
@@ -87,11 +87,11 @@
 
 ---
 
-### 📊 สถิติ GitHub (GitHub Stats)
 [![@coachmaxz's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=coachmaxz&theme=2)](https://git-wrapped.com/2026/coachmaxz)
 
 ---
 
-### 📫 ช่องทางการติดต่อ
+### 📫 Contact
 - **GitHub:** [@coachmaxz](https://github.com/coachmaxz)
-- **Instagram:** [@coachmaxz](https://instagram.com)
+- **Facebook:** [@coachmaxz](https://www.facebook.com/coachmaxz)
+- **Line ID:** [@coachmaxz](https://line.me/ti/p/2qHjR1H3gQ)

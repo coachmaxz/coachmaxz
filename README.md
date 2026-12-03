@@ -129,5 +129,6 @@
 
 ### 📫 Contact
 - **GitHub:** [@coachmaxz](https://github.com/coachmaxz)
+- **LinkedIn:** [@coachmaxz](https://www.linkedin.com/in/coachmaxz)
 - **Facebook:** [@coachmaxz](https://www.facebook.com/coachmaxz)
 - **Line ID:** [@coachmaxz](https://line.me/ti/p/2qHjR1H3gQ)

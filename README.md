@@ -28,6 +28,7 @@
 | **LINE Platform Developer** | LIFF apps, LINE Messaging API, chatbot & automation workflows | 2025 |
 | **DevOps / Server & Infrastructure** | GCP & Azure, Docker, VPS/Ubuntu, CI/CD, MySQL / MongoDB / Redis | 2022 – Present |
 | **Mobile Application Developer** (Outsource / NDA) | Cross-platform Android & iOS with Flutter, React Native, Xamarin, Ionic; real-time features | 2020 – Present |
+| **Senior Software Engineer** (Freelance / Outsource) — Drivesoft Technology Co., Ltd. (Own business, Lampang) | Web apps with PHP & modern JS, RESTful APIs, Tailwind/Bootstrap UI; cross-platform mobile (Flutter, React Native, Xamarin, Ionic); cloud & DevOps on GCP/Azure with Docker & CI/CD; LINE LIFF & Messaging API chatbots | Jul 2016 – Present |
 | **Full Stack Developer** (Outsource / NDA) | PHP & modern JS web apps, RESTful APIs, third-party integrations, Tailwind/Bootstrap UI, performance tuning | 2015 – Present |
 
 ## 🛠️ Tech Stack

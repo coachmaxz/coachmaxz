@@ -4,8 +4,9 @@
 <p align="center">
   <a href="https://drivesoft.online"><img src="https://img.shields.io/badge/Website-drivesoft.online-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/coachmaxz"><img src="https://img.shields.io/badge/LinkedIn-coachmaxz-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
-  <a href="mailto:eakkabin.max@outlook.com"><img src="https://img.shields.io/badge/Email-eakkabin.max%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-Outsource%20%2F%20Freelance-2EA44F?style=for-the-badge" alt="Open to work"/>
+  <a href="mailto:eakkabin.max@outlook.com"><img src="https://img.shields.io/badge/Email-eakkabin.max%40outlook.com-0078D4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTcuODggMTIuMDRxMCAuNDUtLjExLjg3LS4xLjQxLS4zMy43NC0uMjIuMzMtLjU4LjUyLS4zNy4yLS44Ny4ydC0uODUtLjJxLS4zNS0uMjEtLjU3LS41NS0uMjItLjMzLS4zMy0uNzUtLjEtLjQyLS4xLS44NnQuMS0uODdxLjEtLjQzLjM0LS43Ni4yMi0uMzQuNTktLjU0LjM2LS4yLjg3LS4ydC44Ni4ycS4zNS4yMS41Ny41NS4yMi4zNC4zMS43Ny4xLjQzLjEuODh6TTI0IDEydjkuMzhxMCAuNDYtLjMzLjgtLjMzLjMyLS44LjMySDcuMTNxLS40NiAwLS44LS4zMy0uMzItLjMzLS4zMi0uOFYxOEgxcS0uNDEgMC0uNy0uMy0uMy0uMjktLjMtLjdWN3EwLS40MS4zLS43US41OCA2IDEgNmg2LjVWMi41NXEwLS40NC4zLS43NS4zLS4zLjc1LS4zaDEyLjlxLjQ0IDAgLjc1LjMuMy4zLjMuNzVWMTAuODVsMS4yNC43MmguMDFxLjEuMDcuMTguMTguMDcuMTIuMDcuMjV6bS02LTguMjV2M2gzdi0zem0wIDQuNXYzaDN2LTN6bTAgNC41djEuODNsMy4wNS0xLjgzem0tNS4yNS05djNoMy43NXYtM3ptMCA0LjV2M2gzLjc1di0zem0wIDQuNXYyLjAzbDIuNDEgMS41IDEuMzQtLjh2LTIuNzN6TTkgMy43NVY2aDJsLjEzLjAxLjEyLjA0di0yLjN6TTUuOTggMTUuOThxLjkgMCAxLjYtLjMuNy0uMzIgMS4xOS0uODYuNDgtLjU1LjczLTEuMjguMjUtLjc0LjI1LTEuNjEgMC0uODMtLjI1LTEuNTUtLjI0LS43MS0uNzEtMS4yNHQtMS4xNS0uODNxLS42OC0uMy0xLjU1LS4zLS45MiAwLTEuNjQuMy0uNzEuMy0xLjIuODUtLjUuNTQtLjc1IDEuMy0uMjUuNzQtLjI1IDEuNjMgMCAuODUuMjYgMS41Ni4yNi43Mi43NCAxLjIzLjQ4LjUyIDEuMTcuODEuNjkuMyAxLjU2LjN6TTcuNSAyMWgxMi4zOUwxMiAxNi4wOFYxN3EwIC40MS0uMy43LS4yOS4zLS43LjNINy41em0xNS0uMTN2LTcuMjRsLTUuOSAzLjU0WiIvPjwvc3ZnPg==" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20%2F%20Outsource%20%2F%20Freelance-2EA44F?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/NDA-Ready-6E40C9?style=for-the-badge" alt="NDA ready"/>
 </p>
 
 ---
@@ -17,6 +18,7 @@
 - 🏗️ Strong background in designing **scalable systems**, building **cross-platform apps** and managing **DevOps workflows**
 - 🤖 Shipping faster with **AI-powered development** — building **Next.js** + **NestJS** business apps (ERP, Sales, Warehouse) with Claude Code, Codex, Gemini, GLM, NotebookLM, Manus
 - 💬 Building **LINE Platform** solutions — LIFF apps, LINE Messaging API, chatbots & automation
+- 🤝 Open to **Remote / WFH**, **Outsource** and **Freelance** work — happy to sign an **NDA** to keep your project confidential
 - 📍 Based in Lampang, Thailand 🇹🇭
 
 ## 💼 Experience
@@ -115,7 +117,7 @@
 
 ---
 
-<p align="center">💡 Available for <b>outsource & freelance</b> projects — web, mobile, LINE platform and cloud infrastructure. Let's build something together!</p>
+<p align="center">💡 Available for <b>remote (WFH), outsource & freelance</b> projects under <b>NDA</b> — web, mobile, LINE platform and cloud infrastructure. Let's build something together!</p>
 
 ---
 

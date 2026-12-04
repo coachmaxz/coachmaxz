@@ -19,6 +19,7 @@
 - 🤖 Shipping faster with **AI-powered development** — building **Next.js** + **NestJS** business apps (ERP, Sales, Warehouse) with Claude Code, Codex, Gemini, GLM, NotebookLM, Manus
 - 💬 Building **LINE Platform** solutions — LIFF apps, LINE Messaging API, chatbots & automation
 - 🤝 Open to **Remote / WFH**, **Outsource** and **Freelance** work — happy to sign an **NDA** to keep your project confidential
+- 👔 **CEO** of [DRIVESOFT TECHNOLOGY CO., LTD.](https://drivesoft.online) — software development, digital learning media, e-books & training
 - 📍 Based in Lampang, Thailand 🇹🇭
 
 ## 💼 Experience
@@ -31,8 +32,38 @@
 | **LINE Platform Developer** | LIFF apps, LINE Messaging API, chatbot & automation workflows | 2025 |
 | **DevOps / Server & Infrastructure** | GCP & Azure, Docker, VPS/Ubuntu, CI/CD, MySQL / MongoDB / Redis | 2022 – Present |
 | **Mobile Application Developer** (Outsource / NDA) | Cross-platform Android & iOS with Flutter, React Native, Xamarin, Ionic; real-time features | 2020 – Present |
-| **Senior Software Engineer** (Freelance / Outsource) — Drivesoft Technology Co., Ltd. (Own business, Lampang) | Web apps with PHP & modern JS, RESTful APIs, Tailwind/Bootstrap UI; cross-platform mobile (Flutter, React Native, Xamarin, Ionic); cloud & DevOps on GCP/Azure with Docker & CI/CD; LINE LIFF & Messaging API chatbots | Jul 2016 – Present |
+| **CEO & Senior Software Engineer** (Freelance / Outsource) — [DRIVESOFT TECHNOLOGY CO., LTD.](https://drivesoft.online) (Lampang) | Lead the company across 4 lines: system & software development (web apps, back-office, LMS), educational media & video courses, books & e-books, corporate training. Hands-on: web apps with PHP & modern JS, RESTful APIs, Tailwind/Bootstrap UI; cross-platform mobile (Flutter, React Native, Xamarin, Ionic); cloud & DevOps on GCP/Azure with Docker & CI/CD; LINE LIFF & Messaging API chatbots | Jul 2016 – Present |
 | **Full Stack Developer** (Outsource / NDA) | PHP & modern JS web apps, RESTful APIs, third-party integrations, Tailwind/Bootstrap UI, performance tuning | 2015 – Present |
+
+## 🚀 Projects
+
+### 🏍️ PaAew-Ride "ป่ะแอ่วไรด์"
+
+<a href="https://paaew-ride.online"><img src="https://paaew-ride.online/assets/screenshot.png" alt="PaAew-Ride screenshot" width="100%"/></a>
+
+**Real-time group motorcycle trip platform** — ride together as one convoy: nobody gets lost, nobody gets left behind.
+
+- 🗺️ **Route planning** — pin meeting points, gas stations, restaurants, cafés and viewpoints in order
+- 🎟️ **Invite by code** — 7-character invite code, link or QR; up to 30 riders per trip
+- 📍 **Full-screen live ride map** — every rider's position, speed and status (riding / stopped / off-route / offline) in real time
+- 🔔 **5 safety alerts** — unusual stop, drifting 2 km+ from the leader, no signal for 3 min+, battery below 20%, arrival at planned stops
+- 📴 **Offline-first GPS** — positions queue on the device and sync back automatically when signal returns
+- 📊 **Automatic trip summary** — distance, riding time, average & top speed, route history to share
+- 🖥️ **Web dashboard for trip leaders** — manage members & roles (leader / pilot / sweeper), start–end trips, view history
+- 🛡️ **Privacy first** — location shared only inside the trip you joined, no tracking outside trips
+
+**Built with**
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter (mobile)"/>
+  <img src="https://img.shields.io/badge/Next.js-Frontend-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js (frontend)"/>
+  <img src="https://img.shields.io/badge/Rust-API-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust (API)"/>
+  <img src="https://img.shields.io/badge/LINE-Bot%20%2F%20LIFF-06C755?style=for-the-badge&logo=line&logoColor=white" alt="LINE Bot / LIFF"/>
+</p>
+
+<p>
+  <a href="https://paaew-ride.online"><img src="https://img.shields.io/badge/Live-paaew--ride.online-07110B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Live site"/></a>
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -100,6 +131,11 @@
 
 - **Lampang Inter-Tech College** — Information System (IS), 2011 – 2013
 - **Lampang College of Commerce and Technology (LCCT)** — Computer Business, 2009 – 2011
+
+## 🏍️ Hobbies
+
+- 🏍️ Riding my **big bike** on weekend trips to nature spots
+- ☕ Coffee lover — exploring **cafés** on holidays
 
 ## 📊 GitHub Stats
 
